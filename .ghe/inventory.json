@@ -1,6 +1,6 @@
 {
   "version": "2",
-  "cliVersion": "3.3.0",
+  "cliVersion": "3.5.0",
   "features": {
     "features/create_order_saga.feature": {
       "checksum": "9d2f080b16c7972b3dcb9c05390d1fb8d398e61e82e3fdb32a8783be77d8349c",
@@ -106,32 +106,46 @@
       "generatedAt": "2026-10-25T04:57:32.092Z"
     },
     {
+      "filePath": "frontend/src/api/auth.ts",
+      "type": "test",
+      "checksum": "a4e7c3ed3379c028c1e83060f5f2ac72105a8ef10f632436928f5d7ce64e2151",
+      "feature": "features/create_order_saga.feature",
+      "generatedAt": "2026-11-26T12:42:00.483Z"
+    },
+    {
       "filePath": "frontend/src/api/order-saga-client.test.ts",
       "type": "test",
-      "checksum": "46774cfb1f3b35ac412260aaded9d7f110bfd6a21c1161c4f6cb1b614e39e1ae",
+      "checksum": "2fbcf49dbbd41aa6bd5ea4a399e7f616252b35ed35bd9358df6c202302557309",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-26T12:42:00.483Z"
     },
     {
       "filePath": "frontend/src/api/order-saga-client.ts",
       "type": "test",
-      "checksum": "5410db29b3b5e3482892eaf22c084d9bebfd4e9a43f0c4b6d990b2c89ae25a1b",
+      "checksum": "d147e349eec5c843c43327564ad107b12e45553007990022386abcefc9f279f3",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-26T12:42:00.483Z"
     },
     {
       "filePath": "frontend/src/components/OrderSagaPanel.test.ts",
       "type": "test",
-      "checksum": "f9338f7e4169ed8035ec3e64fa33a3e96b07a001e275c7332d722c6d36d5fda6",
+      "checksum": "6f9cc547c468224b63fe3666004081551b768f7a471d73417179a3d7127847e9",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-26T12:42:00.483Z"
     },
     {
       "filePath": "frontend/src/components/OrderSagaPanel.vue",
       "type": "test",
-      "checksum": "44c95f51a137ce32de26cf738563379c396787fbccbc225595e6a56bbdb1bf61",
+      "checksum": "8f0172c6b258f2b7abac2f07cfb3b8ea32c34cf7f274cd35c426d54e4342cf34",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-26T12:42:00.483Z"
+    },
+    {
+      "filePath": "frontend/src/components/SignInPanel.vue",
+      "type": "test",
+      "checksum": "3a09942995cf4da8143ede6036a4b41a443537221f19c28e06fe3cd0b91a8e25",
+      "feature": "features/create_order_saga.feature",
+      "generatedAt": "2026-11-26T12:42:00.483Z"
     },
     {
       "filePath": "frontend/src/env.d.ts",
@@ -143,23 +157,23 @@
     {
       "filePath": "frontend/src/main.ts",
       "type": "test",
-      "checksum": "c856f70791723461deb1c6bb0596938dcc2ec58a49481fd29e46f2192786bf38",
+      "checksum": "d7b50213b459aeff5dbb18a692861c0f780debf58b230ba4d04c73abbbbe4a44",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-26T12:42:00.483Z"
     },
     {
       "filePath": "frontend/src/stores/order-saga.store.test.ts",
       "type": "test",
-      "checksum": "b126f412d1f8e659cd965dbfe3ce95975ac74ce8d8bde530acc30a9754e41e5e",
+      "checksum": "c6f7ebe2413afa8c6afd60fbf88cb23756d9e8d742d9f35ddb05528745785fcc",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-26T12:42:00.483Z"
     },
     {
       "filePath": "frontend/src/stores/order-saga.store.ts",
       "type": "test",
-      "checksum": "780bba0230d06532a3ec2d721d46a0f773f6b54ca3082b1baa0025c67115cf53",
+      "checksum": "dba2d7d6ed251ccc78dc8e1fe872917462b9f96b0f824fdbb96ea7e93c4e9df9",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-26T12:42:00.483Z"
     },
     {
       "filePath": "frontend/tsconfig.json",
@@ -185,9 +199,9 @@
     {
       "filePath": "pom.xml",
       "type": "config",
-      "checksum": "d1f56b86c5063d892887bf5a46968f1e9934531a12cea45b77475f8f7727fcad",
+      "checksum": "3cdecc226e97c51348a6de5c6091e325edddacbf2486d5fcd370e9c4901dbb5d",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-26T12:42:00.483Z"
     },
     {
       "filePath": "prompts/backend-agent.md",
@@ -227,9 +241,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/api/OrderSagaController.java",
       "type": "test",
-      "checksum": "d74e851fd62bf631628a2bf339168e073f959fe4e65b310c50cd8cfbf97964a5",
+      "checksum": "c2a7488f4451c64b23062284af7482256642a96318c438888f301b235be3cb02",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-26T12:42:00.483Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/Application.java",
@@ -330,6 +344,13 @@
       "generatedAt": "2026-10-25T04:57:32.092Z"
     },
     {
+      "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/AccountService.java",
+      "type": "test",
+      "checksum": "c1a997a8e9180741436328f19244f744e7c0ea2b84f1254c2342203a60e2f229",
+      "feature": "features/create_order_saga.feature",
+      "generatedAt": "2026-11-26T12:42:00.483Z"
+    },
+    {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/Broker.java",
       "type": "test",
       "checksum": "a3c203750628ee04eaa26bbe922f260d658ba437766418544b5bb1ff21def775",
@@ -346,9 +367,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/CommandService.java",
       "type": "test",
-      "checksum": "7fce8c9417b78f96453f643b0590586c9c4f6183d230ade710bfa2df95d876d4",
+      "checksum": "19b8969a469dcd5a2f44869e232bc0b7b7f7008e102e154b6d3c90df0b1f4269",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-26T12:42:00.483Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/ConnectionFactory.java",
@@ -356,6 +377,13 @@
       "checksum": "7d882620299e35ff819a0afc196e449d97ad06c8df0af05a8e7011f641737c9a",
       "feature": "features/create_order_saga.feature",
       "generatedAt": "2026-11-03T13:47:21.672Z"
+    },
+    {
+      "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/Contracts.java",
+      "type": "test",
+      "checksum": "98128691f812855b4eb95d5df78bb10ade49d0a2b49a2b969448d544038515b3",
+      "feature": "features/create_order_saga.feature",
+      "generatedAt": "2026-11-26T12:42:00.483Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/EventPublisher.java",
@@ -416,9 +444,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/Schema.java",
       "type": "test",
-      "checksum": "f82d7ce4d5eaa8098971f35017518714786a8594671a3e0f07fcfd73cba7dc37",
+      "checksum": "55043ca4a30f496cd5b1e04ed2d85d12b63143e1e586153ce1e7a558920ef8b2",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-26T12:42:00.483Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/Telemetry.java",
@@ -472,9 +500,9 @@
     {
       "filePath": "src/test/java/com/example/transactionalsystemjavavue/runtime/RuntimeIntegrationTest.java",
       "type": "test",
-      "checksum": "86636a6dcdf0e9685588d974b3070f74e2933db5a27b17614f462a9a9b92de29",
+      "checksum": "c4e1efe2c01ff247781775908e87da41dfa6cacbb00163c6cf90be06652d4fd0",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-26T12:42:00.483Z"
     }
   ],
   "executions": []
