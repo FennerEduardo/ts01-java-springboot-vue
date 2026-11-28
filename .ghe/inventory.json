@@ -1,13 +1,13 @@
 {
   "version": "2",
-  "cliVersion": "3.5.0",
+  "cliVersion": "3.6.0",
   "features": {
     "features/create_order_saga.feature": {
       "checksum": "9d2f080b16c7972b3dcb9c05390d1fb8d398e61e82e3fdb32a8783be77d8349c",
       "contracts": {
         "contracts/create-order-saga/ADR-OrderSaga.md": "27cb62b740daa8e8def4310a2ab3c0817feaf3fcbd45e9d6e8d3bbac2ec48a89",
-        "contracts/create-order-saga/openapi.json": "80ae859b9a84b5516b6bd7f2d3f15b6b70d988ba290c3ae413ffe40ab6f97888",
-        "openapi.json": "478abc7008f79ad3ed880608de3e0e1f68c4230073ec85e6f876b9014cd6546a",
+        "contracts/create-order-saga/openapi.json": "d41234a855aa63b86288a789ede1ab0ea86d2948132d610b48e35662478ad7ad",
+        "openapi.json": "570b5488a583db3cb37526f2485d612e9eea8f16e50eae78a744bc079273b819",
         "contracts/create-order-saga/asyncapi.json": "e39eff666e3be74840501c7c093b02b1c0cf9eadfb62b71f1771607ca0246529",
         "asyncapi.json": "2ecbcd5ff7c36576dbe32762f333f771f6ede85149e35453c8f68d00376b3344"
       }
@@ -24,9 +24,9 @@
     {
       "filePath": ".env.example",
       "type": "config",
-      "checksum": "3923d350b6876b76bd0bd910329824e497e06d618bf1c38a619b0abf601a3940",
+      "checksum": "c93738f31105c14dfcd74aebb60cf324979537775cec5b0cf1fbad9a6749044b",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-11-03T13:47:21.672Z"
+      "generatedAt": "2026-11-28T09:46:56.914Z"
     },
     {
       "filePath": "ADR-001-architecture-decisions.md",
@@ -59,9 +59,9 @@
     {
       "filePath": "contracts/create-order-saga/openapi.json",
       "type": "openapi",
-      "checksum": "80ae859b9a84b5516b6bd7f2d3f15b6b70d988ba290c3ae413ffe40ab6f97888",
+      "checksum": "d41234a855aa63b86288a789ede1ab0ea86d2948132d610b48e35662478ad7ad",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-28T09:46:56.914Z"
     },
     {
       "filePath": "docker-compose.yml",
@@ -192,9 +192,9 @@
     {
       "filePath": "openapi.json",
       "type": "openapi",
-      "checksum": "478abc7008f79ad3ed880608de3e0e1f68c4230073ec85e6f876b9014cd6546a",
+      "checksum": "570b5488a583db3cb37526f2485d612e9eea8f16e50eae78a744bc079273b819",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-28T09:46:56.914Z"
     },
     {
       "filePath": "pom.xml",
@@ -232,6 +232,13 @@
       "generatedAt": "2026-10-25T04:57:32.092Z"
     },
     {
+      "filePath": "src/main/java/com/example/transactionalsystemjavavue/api/ContractExceptionHandlers.java",
+      "type": "test",
+      "checksum": "83efc7aefdeb9d8125d38ab65f2b42affd510a8f6f5deef542b4e610dbe3b8a1",
+      "feature": "features/create_order_saga.feature",
+      "generatedAt": "2026-11-28T09:46:56.914Z"
+    },
+    {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/api/HealthController.java",
       "type": "test",
       "checksum": "e6651a933996d5a7adf938f9c57836a65f5015f5aa750fb66fd81a76c3b0fe2b",
@@ -241,9 +248,16 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/api/OrderSagaController.java",
       "type": "test",
-      "checksum": "c2a7488f4451c64b23062284af7482256642a96318c438888f301b235be3cb02",
+      "checksum": "37539992e9d697925804f492d1ac846d2b0cb6e1aca1624abd115974032f1538",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-11-26T12:42:00.483Z"
+      "generatedAt": "2026-11-28T09:46:56.914Z"
+    },
+    {
+      "filePath": "src/main/java/com/example/transactionalsystemjavavue/api/Problems.java",
+      "type": "test",
+      "checksum": "5c2492cf9ea705994dc259ea233718d966df8b17cc7a2fc394c76c426afbfa08",
+      "feature": "features/create_order_saga.feature",
+      "generatedAt": "2026-11-28T09:46:56.914Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/Application.java",
@@ -290,9 +304,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/auth/JwtTenantFilter.java",
       "type": "test",
-      "checksum": "dc85ccd90337cbff78fcddd7aa998816f11fddf9b1ee8e02368f821d796b5cda",
+      "checksum": "6978555319578151a22426b7d033a8f1a3dea52cec68087868d72700c8b70959",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-28T09:46:56.914Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/domain/DomainValidationException.java",
@@ -339,9 +353,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/infrastructure/telemetry/OpenTelemetryConfig.java",
       "type": "test",
-      "checksum": "fa349924e5aa47cd1ab84911bee2d79a2cb3c2058a6aa509139f4d4b1342953a",
+      "checksum": "5bde03b1a217e9d207161a8a2b023702a662c4b869bf21884d7b2cbb7a8918f8",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-28T09:46:56.914Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/AccountService.java",
@@ -367,9 +381,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/CommandService.java",
       "type": "test",
-      "checksum": "19b8969a469dcd5a2f44869e232bc0b7b7f7008e102e154b6d3c90df0b1f4269",
+      "checksum": "0b25f77ee73216cc04fb342d63cd35580151bb7027d9e5bd140d46a9f8946a8c",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-11-26T12:42:00.483Z"
+      "generatedAt": "2026-11-28T09:46:56.914Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/ConnectionFactory.java",
@@ -381,9 +395,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/Contracts.java",
       "type": "test",
-      "checksum": "98128691f812855b4eb95d5df78bb10ade49d0a2b49a2b969448d544038515b3",
+      "checksum": "30618f580481c8b275c6bc3f77646abb31c43b47c9d5d8da4cf74d54eaae61c6",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-11-26T12:42:00.483Z"
+      "generatedAt": "2026-11-28T09:46:56.914Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/EventPublisher.java",
@@ -405,6 +419,13 @@
       "checksum": "11ca85c01fe078944cae61657341ea54d2438d2e492f5b5e1e2460880d1987d3",
       "feature": "features/create_order_saga.feature",
       "generatedAt": "2026-10-25T04:57:32.092Z"
+    },
+    {
+      "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/Money.java",
+      "type": "test",
+      "checksum": "fab1397a87b2a7ddc1aa987c3fd2c84fd196cbe882dccf50dc689cb61849f6f2",
+      "feature": "features/create_order_saga.feature",
+      "generatedAt": "2026-11-28T09:46:56.914Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/OutboxRelay.java",
@@ -430,9 +451,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/RuntimeConfiguration.java",
       "type": "test",
-      "checksum": "df877c5b4e3617e22cd134c3b1bb97ecabd7bbaab8ca5c689492e464a92993c2",
+      "checksum": "9686c4fe106d8458cbc84258dc0cc7da492ce6968dfd5148e3e6ca042de6dce2",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-28T09:46:56.914Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/SagaOrchestrator.java",
@@ -444,9 +465,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/Schema.java",
       "type": "test",
-      "checksum": "55043ca4a30f496cd5b1e04ed2d85d12b63143e1e586153ce1e7a558920ef8b2",
+      "checksum": "fb402d1365c96f080766f2245fd05fab0a2d3f2144c94678126a66f2d9d4f308",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-11-26T12:42:00.483Z"
+      "generatedAt": "2026-11-28T09:46:56.914Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavavue/runtime/Telemetry.java",
@@ -472,9 +493,9 @@
     {
       "filePath": "src/test/java/com/example/transactionalsystemjavavue/api/OrderSagaHttpIntegrationTest.java",
       "type": "test",
-      "checksum": "a1bf39d414b4535b93b27936d90b95008de1b6a6742cb5e1e9e2d68f093f3bc4",
+      "checksum": "417f50a5e66b9def3ff2428284147b402f36e8188bcaca0cee2f954a91282bf7",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-10-25T04:57:32.092Z"
+      "generatedAt": "2026-11-28T09:46:56.914Z"
     },
     {
       "filePath": "src/test/java/com/example/transactionalsystemjavavue/bdd/OrderSagaSteps.java",
@@ -498,11 +519,18 @@
       "generatedAt": "2026-10-25T04:57:32.092Z"
     },
     {
+      "filePath": "src/test/java/com/example/transactionalsystemjavavue/runtime/MoneyTest.java",
+      "type": "test",
+      "checksum": "5cfaf17dd32cffb004bfa5aa0ff83dd714c33a62b6f083781e1c4c07a0f39178",
+      "feature": "features/create_order_saga.feature",
+      "generatedAt": "2026-11-28T09:46:56.914Z"
+    },
+    {
       "filePath": "src/test/java/com/example/transactionalsystemjavavue/runtime/RuntimeIntegrationTest.java",
       "type": "test",
-      "checksum": "c4e1efe2c01ff247781775908e87da41dfa6cacbb00163c6cf90be06652d4fd0",
+      "checksum": "35a467f7341f89935238102852a22155afec51483cab34a363ae3e982f604f33",
       "feature": "features/create_order_saga.feature",
-      "generatedAt": "2026-11-26T12:42:00.483Z"
+      "generatedAt": "2026-11-28T09:46:56.914Z"
     }
   ],
   "executions": []
